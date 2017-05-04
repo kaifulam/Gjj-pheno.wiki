@@ -12,7 +12,7 @@ The [7 detectors](https://home.cern/about/experiments) along the [Large Hadron C
 
 There're many smart people in CERN. (duh..) Some of them write algorithms to reconstruct trajectories of particles inside the detector. This is like tracing a [multiple head missile](https://en.wikipedia.org/wiki/Multiple_independently_targetable_reentry_vehicle#/media/File:Minuteman_III_MIRV_path.svg) backwards to the origin. The goal here is to identify the original particle (actually observed as [Jets](https://en.wikipedia.org/wiki/Jet_(particle_physics))) that creates all these mess in the detector based on a collection of trajectory variables.
 
-This is where neural network comes in! We train the neural network by feeding in the variables of each jet, and give it the correct answer (say.. jet of a bottom quark). We train the networking using, say.. 10 million examples. And we see that the neural network model performs better in classifying particles than if we were to use each variable alone. 
+This is where neural network comes in! We train the neural network by feeding in the variables of each jet, and give it the correct answer (say.. jet of a bottom quark). After seeing say.. 10 million examples, we see that the neural network model learn to identify particles, and it performs better than if we were to identify particles using each variable alone.
 
 This is a follow on study of [this](https://arxiv.org/pdf/1607.08633.pdf) paper by [Dan Guest](https://github.com/dguest/delphes-rave/wiki/Output-Format)
 
